@@ -9,18 +9,18 @@ The module contains following parts:
 * Automatic mode (called in EEPMain)
 * Show status (at any time)
 
-# Initialization (once)
+## Initialization (once)
 
 The initialization of the module is implemented in function `init`.
 This function runs some consistency checks on the user data, copies the user data into the internal tables, and activates the _“find mode for trains”_.
 
-## Consistency checks
+### Consistency checks
 
 It’s optional to provide data for parameter `blockSignals` (which is an unordered array of block signal numbers describing which signals are under control of the module). If you provide this parameter, then you get additional consistency checks as part of the init call:
 * Do all blocks used in parameters `allowed`, `twoWayBlocks`, `routes` and `paths` exist?
 * Do all blocks in `blockSignals` have a starting and ending block in `routes`?
 
-## Copy user parameter into internal tables
+### Copy user parameter into internal tables
 
 The user data is not used in its original form but transformed and copied into internal tables. This additional transformation decouples the format of the user input from the internal representation and prepares for performance optimizations.
 Example: a complex path like  
@@ -29,7 +29,7 @@ in parameter paths which is a compact notation and still easy to understand for 
 	`{ {1,3 4}, {1,3,5}, {2,3,4}, {2,3,5} }`  
 which allows optimized access for the program.   
 
-# Set runtime parameters (at any time)
+## Set runtime parameters (at any time)
 
 **`logLevel`**: The module uses two auxiliary functions to print messages in the EEP log window.
 Function `printLog` checks the current log level as defined with parameter `logLevel` and calls the original `print` function passing all other parameters to this function..
@@ -43,7 +43,7 @@ Some of the following format codes are used in the tipp texts: `<j>` left-aligne
 
 **`startTrains`**: Use this option to activate or deactivate all train signals (instead of calling `EEPSetSignal` for all train signals by yourself).
 
-# Find mode for trains (once)
+## Find mode for trains (once)
 
 The purpose of the _”find mode for trains”_ is to find all trains running on the layout and identify the blocks where these trains are located. Because of this mode no data slots are required to keep track of the internal status of EEP between closing and reopening a track layout. You can save and load the layout at any time!  
 The _”find mode for trains”_ first sets the main signal and all block signals to “red”. Trains are either already within the reach of a block signal or are traveling towards the next block. In any case these trains get identified and will stop at the block signal.  
@@ -52,7 +52,7 @@ To end the ”find mode for trains” you have two options:
 1. manually: simply check the layout if all trains came to a stop at a block signal. Then activate the main signal.
 1. automatic: if you provide a complete table `trains` containing all trains then you can request automatic start via runtime parameter `start = true` which you can set using the function `set`. As soon as the _”find mode for trains”_ has identified all trains it will start run mode.
    
-# Run mode (called in EEPMain)
+## Run mode (called in EEPMain)
 
 The sensors (contacts) inform the module about trains entering a block by calling a generated function per block.  
 Function `run` is the core of the module. The function 
