@@ -6,7 +6,7 @@ The module contains following parts:
     * Copy user data into internal tables
 * Set runtime parameters (at any time)
 * Find mode for trains (once)
-* Automatic mode (called in EEPMain)
+* Run mode (called in EEPMain)
 * Show status (at any time)
 
 ## Initialization (once)
