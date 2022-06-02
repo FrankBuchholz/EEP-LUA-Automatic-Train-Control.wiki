@@ -1,0 +1,2 @@
+The initialization of the module is implemented in function `init`.
+This function runs some consistency checks on the user data, copies the user data into the internal tables, and activates the _“find mode for trains”_.
