@@ -29,7 +29,7 @@ in parameter paths which is a compact notation and still easy to understand for 
 	`{ {1,3 4}, {1,3,5}, {2,3,4}, {2,3,5} }`  
 which allows optimized access for the program.   
 
-## Set runtime parameters (at any time)
+# Set runtime parameters (at any time)
 
 **`logLevel`**: The module uses two auxiliary functions to print messages in the EEP log window.
 Function `printLog` checks the current log level as defined with parameter `logLevel` and calls the original `print` function passing all other parameters to this function..
@@ -43,7 +43,7 @@ Some of the following format codes are used in the tipp texts: `<j>` left-aligne
 
 **`startTrains`**: Use this option to activate or deactivate all train signals (instead of calling `EEPSetSignal` for all train signals by yourself).
 
-## Find mode for trains (once)
+# Find mode for trains (once)
 
 The purpose of the _”find mode for trains”_ is to find all trains running on the layout and identify the blocks where these trains are located. Because of this mode no data slots are required to keep track of the internal status of EEP between closing and reopening a track layout. You can save and load the layout at any time!  
 The _”find mode for trains”_ first sets the main signal and all block signals to “red”. Trains are either already within the reach of a block signal or are traveling towards the next block. In any case these trains get identified and will stop at the block signal.  
