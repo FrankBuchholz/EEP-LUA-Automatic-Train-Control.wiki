@@ -37,7 +37,7 @@ Function `check` does not use option `logLevel` but uses a similar approach to c
 
 **`showTippText`**: The function showSignalStatus is called in every cycle of function EEPMain. The boolean value of option showTippText is directly used to activate/deactivate the tipp texts. 
 
-Some of the following format codes are used in the tipp texts: `<j>` left-aligned, `<c>` centered, `<r>` right-aligned, `<br>` line break, `<b>` bold `</b>`, `<i>` italic `</i>`, `<fgrgb=0,0,0>` font color, `<bgrgb=0,0,0>` background color, for details see [https://www.eepforum.de/forum/thread/34860-7-6-3-tipp-texte-f%C3%BCr-objekte-und-kontaktpunkte/](https://www.eepforum.de/forum/thread/34860-7-6-3-tipp-texte-f%C3%BCr-objekte-und-kontaktpunkte/) 
+Some of the following format codes are used in the tipp texts: `<j>` left-aligned, `<c>` centered, `<r>` right-aligned, `<br>` line break, `<b>` bold `</b>`, `<i>` italic `</i>`, `<fgrgb=0,0,0>` font color, `<bgrgb=0,0,0>` background color, for details see [Tipp-Texte für Objekte und Kontaktpunkte](https://www.eepforum.de/forum/thread/34860-7-6-3-tipp-texte-f%C3%BCr-objekte-und-kontaktpunkte/)
 
 **`start`**: You can use this option to start (true) or stop (false) the main signal (instead of calling `EEPSetSignal` by yourself). During _”find mode for trains”_, the start is delayed until all trains are identified and assigned to a block. Therefore you can set this option even during _“find mode for trains”_ without disturbing the program.
 
