@@ -1,4 +1,4 @@
-# Table TrainTab
+### Table TrainTab
 
 In addition to the components **`name`**, **`signal`** and **`allowed`** we see following components in this table:
 
@@ -13,21 +13,21 @@ The target speed gets copied from the trains table provided by the user. The cur
 
 **`visits`**  This field counts the blocks which a train has visited. It has a statistical purpose only.
 
-# Table `pathTab`
+### Table `pathTab`
 
 This table contains the expanded paths which are available for routing.
 
 **`visits`**  
 This field counts the trains which have used this path. It has a statistical purpose only.
 
-# Table `routeTab`
+### Table `routeTab`
 
 This table contains the turnout settings for the path between two adjacent blocks.
 
 **`visits`**  
 This field counts the trains which have used this route. It has a statistical purpose only.
 
-# Table `BlockTab`
+### Table `BlockTab`
 
 In addition to the components **`signal`** and **`twoWayBlock`** we see following components in this table:
 
@@ -47,7 +47,7 @@ Stop times, per train per block, are specified in the allowed table. Upon arriva
 **`visits`**  
 This field counts the trains which have visited the block. It has a statistical purpose only.
 
-# Table `availablePath`
+### Table `availablePath`
 
 This table is cleared every Lua cycle and then built up again. It holds the 'available routes for all the trains that requested new routes. Lua randomly selects one route from the list.  
 That train will be the only one allowed to start a new route during this Lua cycle. Lua will now reserve the via blocks (if there are any) and the destination block and the turnouts of this route. This could mean that other routes that were available this same cycle may now not be available anymore, which is why the table is cleared and recalculated every Lua cycle.
