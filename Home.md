@@ -9,3 +9,5 @@ Here you find details about the module which go beyond the level of the user doc
 [[Data internally used by the Lua module]]
 
 [[How does the module reverse the direction of trains?]]
+
+[[Special topics]]
