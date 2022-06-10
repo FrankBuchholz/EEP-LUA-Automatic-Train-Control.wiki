@@ -6,4 +6,4 @@
 1. The program starts for every block signal and follows tracks _forwards_ spawning at to find all next signals (→​ table `routes`).
 1. The program starts for every block signal and follows tracks _backwards_ to find the next signal on the other side of the track (→​ table `two_way_blocks`).
 1. The program reads the list of EEP routes and prepares an allowed table for each EEP route.
-1. Finally the data is sent to the [generation program](https://frankbuchholz.github.io/EEP_convert_anl3_file/EEP_blockControl.html)​ which prints the output and copies it into the clipboard.
+1. Finally the data is sent to the [generation program](https://frankbuchholz.github.io/EEP_convert_anl3_file/EEP_blockControl.html)​ which shows the Lua code and copies it into the clipboard.
