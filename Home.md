@@ -8,6 +8,8 @@ Here you find details about the module which go beyond the level of the user doc
 
 [[Data internally used by the Lua module]]
 
+[[How does the module detect the language of the installed EEP version?]]
+
 [[How does the module reverse the direction of trains?]]
 
 [[How do the online tools generate the Lua script?]]
